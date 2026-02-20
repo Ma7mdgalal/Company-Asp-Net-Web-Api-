@@ -1,0 +1,17 @@
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\bin\Debug\net8.0\Contracts.deps.json
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\bin\Debug\net8.0\Contracts.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\bin\Debug\net8.0\Contracts.pdb
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\obj\Debug\net8.0\Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\obj\Debug\net8.0\Contracts.AssemblyInfoInputs.cache
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\obj\Debug\net8.0\Contracts.AssemblyInfo.cs
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\obj\Debug\net8.0\Contracts.csproj.CoreCompileInputs.cache
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\obj\Debug\net8.0\Contracts.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\obj\Debug\net8.0\refint\Contracts.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\obj\Debug\net8.0\Contracts.pdb
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\obj\Debug\net8.0\ref\Contracts.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\bin\Debug\net8.0\Entities.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\bin\Debug\net8.0\Entities.pdb
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\obj\Debug\net8.0\Contracts.csproj.AssemblyReference.cache
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\obj\Debug\net8.0\Contracts.csproj.Up2Date
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\bin\Debug\net8.0\Shared.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Contracts\bin\Debug\net8.0\Shared.pdb

@@ -1,0 +1,57 @@
+2026-02-10 02:09:18.7307 ERROR Something went wrong: System.ArgumentException: An element with the same key 'Id' already exists in the ExpandoObject. (Parameter 'key')
+   at System.Dynamic.ExpandoObject.TrySetValue(Object indexClass, Int32 index, Object value, String name, Boolean ignoreCase, Boolean add)
+   at System.Dynamic.ExpandoObject.TryAddMember(String key, Object value)
+   at Service.DataShaping.DataShaper`1.FetchDataForEntity(T entity, IEnumerable`1 requiredProperties) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\DataShaping\DataShaper.cs:line 93
+   at Service.DataShaping.DataShaper`1.FetchData(IEnumerable`1 entities, IEnumerable`1 requiredProperties) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\DataShaping\DataShaper.cs:line 73
+   at Service.DataShaping.DataShaper`1.ShapeData(IEnumerable`1 entities, String fieldsString) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\DataShaping\DataShaper.cs:line 27
+   at Service.Service.Contracts.EmployeeService.GetEmployeesAsync(Guid companyId, EmployeeParameters employeeParameters, Boolean trackChanges) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\Service.Contracts\EmployeeService.cs:line 41
+   at Presentation.Controllers.EmployeesController.GetEmployeesForCompany(Guid companyId, EmployeeParameters employeeParameters)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-02-10 02:27:38.4318 ERROR Something went wrong: System.ArgumentException: An element with the same key 'Id' already exists in the ExpandoObject. (Parameter 'key')
+   at System.Dynamic.ExpandoObject.TrySetValue(Object indexClass, Int32 index, Object value, String name, Boolean ignoreCase, Boolean add)
+   at System.Dynamic.ExpandoObject.TryAddMember(String key, Object value)
+   at Service.DataShaping.DataShaper`1.FetchDataForEntity(T entity, IEnumerable`1 requiredProperties) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\DataShaping\DataShaper.cs:line 93
+   at Service.DataShaping.DataShaper`1.FetchData(IEnumerable`1 entities, IEnumerable`1 requiredProperties) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\DataShaping\DataShaper.cs:line 73
+   at Service.DataShaping.DataShaper`1.ShapeData(IEnumerable`1 entities, String fieldsString) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\DataShaping\DataShaper.cs:line 27
+   at Service.Service.Contracts.EmployeeService.GetEmployeesAsync(Guid companyId, EmployeeParameters employeeParameters, Boolean trackChanges) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\Service.Contracts\EmployeeService.cs:line 41
+   at Presentation.Controllers.EmployeesController.GetEmployeesForCompany(Guid companyId, EmployeeParameters employeeParameters) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Presentation\Controllers\EmployeesController.cs:line 28
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-02-10 15:55:22.7719 ERROR Something went wrong: System.ArgumentException: An element with the same key 'Id' already exists in the ExpandoObject. (Parameter 'key')
+   at System.Dynamic.ExpandoObject.TrySetValue(Object indexClass, Int32 index, Object value, String name, Boolean ignoreCase, Boolean add)
+   at System.Dynamic.ExpandoObject.TryAddMember(String key, Object value)
+   at Service.DataShaping.DataShaper`1.FetchDataForEntity(T entity, IEnumerable`1 requiredProperties) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\DataShaping\DataShaper.cs:line 93
+   at Service.DataShaping.DataShaper`1.FetchData(IEnumerable`1 entities, IEnumerable`1 requiredProperties) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\DataShaping\DataShaper.cs:line 73
+   at Service.DataShaping.DataShaper`1.ShapeData(IEnumerable`1 entities, String fieldsString) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\DataShaping\DataShaper.cs:line 27
+   at Service.Service.Contracts.EmployeeService.GetEmployeesAsync(Guid companyId, EmployeeParameters employeeParameters, Boolean trackChanges) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Service\Service.Contracts\EmployeeService.cs:line 41
+   at Presentation.Controllers.EmployeesController.GetEmployeesForCompany(Guid companyId, EmployeeParameters employeeParameters) in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Presentation\Controllers\EmployeesController.cs:line 28
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)

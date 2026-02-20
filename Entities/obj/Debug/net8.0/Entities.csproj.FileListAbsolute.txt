@@ -1,0 +1,15 @@
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\bin\Debug\net8.0\Entities.deps.json
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\bin\Debug\net8.0\Entities.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\bin\Debug\net8.0\Entities.pdb
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\obj\Debug\net8.0\Entities.GeneratedMSBuildEditorConfig.editorconfig
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\obj\Debug\net8.0\Entities.AssemblyInfoInputs.cache
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\obj\Debug\net8.0\Entities.AssemblyInfo.cs
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\obj\Debug\net8.0\Entities.csproj.CoreCompileInputs.cache
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\obj\Debug\net8.0\Entities.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\obj\Debug\net8.0\refint\Entities.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\obj\Debug\net8.0\Entities.pdb
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\obj\Debug\net8.0\ref\Entities.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\bin\Debug\net8.0\Shared.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\bin\Debug\net8.0\Shared.pdb
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\obj\Debug\net8.0\Entities.csproj.AssemblyReference.cache
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Entities\obj\Debug\net8.0\Entities.csproj.Up2Date

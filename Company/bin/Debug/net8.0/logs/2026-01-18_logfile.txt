@@ -1,0 +1,25 @@
+2026-01-18 16:15:43.2341 ERROR Something went wrong in the GetAllCompanies service method: The ConnectionString property has not been initialized.
+2026-01-18 16:26:26.3017 ERROR Something went wrong in the GetAllCompanies service method: The ConnectionString property has not been initialized.
+2026-01-18 16:27:06.4702 ERROR Something went wrong in the GetAllCompanies service method: The ConnectionString property has not been initialized.
+2026-01-18 16:28:11.6406 ERROR Something went wrong in the GetAllCompanies service method: The ConnectionString property has not been initialized.
+2026-01-18 16:30:06.3623 INFO Returned all companies from database.
+2026-01-18 17:52:09.2570 INFO Returned all companies from database.
+2026-01-18 18:47:30.5030 INFO Returned all companies from database.
+2026-01-18 19:33:15.6046 INFO Returned all companies from database.
+2026-01-18 19:57:19.8747 ERROR Something went wrong: System.Exception: Exception
+   at Presentation.Controllers.CompaniesController.GetCompanies() in D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Presentation\Controllers\CompaniesController.cs:line 21
+   at lambda_method2(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)

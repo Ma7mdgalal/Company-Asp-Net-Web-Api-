@@ -1,0 +1,37 @@
+﻿using Contracts;
+using LoggerService;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection;
+using Repository;
+using Service.Contracts;
+using Service.Service.Contracts;
+
+namespace Company.Extensions
+{
+    public static class ServiceExtensions
+    {
+        public static void ConfigureSqlContext(this IServiceCollection services, string connectionString) =>
+            services.AddDbContext<RepositoryContext>(opts => opts.UseSqlServer(connectionString));
+        public static void ConfigureCors(this IServiceCollection services)
+        {
+            services.AddCors(options => {
+            options.AddPolicy("CorsPolicy",
+                builder => builder
+                .AllowAnyOrigin()
+                .AllowAnyMethod()
+                .AllowAnyHeader()
+                .WithExposedHeaders("X-Pagination")
+                    ); 
+            });
+        }
+        public static void ConfigureIISIntegration(this IServiceCollection services) =>
+                services.Configure<IISOptions>(options =>
+                    {
+        });
+        public static void ConfigureLoggerService(this IServiceCollection services) => services.AddSingleton<ILoggerManager, LoggerManager>();
+
+        public static void ConfigureRepository(this IServiceCollection services) => services.AddScoped<IRepositoryManager, Repository.RepositoryManager>();
+        public static void ConfigureServiceManager(this IServiceCollection services) => services.AddScoped<IServiceManager, ServiceManager>();
+    }
+}

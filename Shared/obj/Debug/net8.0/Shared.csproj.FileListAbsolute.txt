@@ -1,0 +1,11 @@
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Shared\bin\Debug\net8.0\Shared.deps.json
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Shared\bin\Debug\net8.0\Shared.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Shared\bin\Debug\net8.0\Shared.pdb
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Shared\obj\Debug\net8.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Shared\obj\Debug\net8.0\Shared.AssemblyInfoInputs.cache
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Shared\obj\Debug\net8.0\Shared.AssemblyInfo.cs
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Shared\obj\Debug\net8.0\Shared.csproj.CoreCompileInputs.cache
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Shared\obj\Debug\net8.0\Shared.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Shared\obj\Debug\net8.0\refint\Shared.dll
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Shared\obj\Debug\net8.0\Shared.pdb
+D:\Backend_learning\Ultimate Asp Net Core Web Api Book\Company\Shared\obj\Debug\net8.0\ref\Shared.dll
